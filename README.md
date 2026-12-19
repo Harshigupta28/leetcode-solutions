@@ -10,6 +10,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0032-longest-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0301-remove-invalid-parentheses) |
+| [0383-ransom-note](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0415-add-strings](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0415-add-strings) |
 | [0678-valid-parenthesis-string](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0856-score-of-parentheses) |
@@ -173,6 +174,7 @@
 | [0219-contains-duplicate-ii](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
+| [0383-ransom-note](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -485,6 +487,7 @@
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0383-ransom-note) |
 | [1267-count-servers-that-communicate](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1267-count-servers-that-communicate) |
 ## Ordered Set
 |  |
