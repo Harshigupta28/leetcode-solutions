@@ -291,6 +291,7 @@
 | [0189-rotate-array](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0319-bulb-switcher) |
@@ -378,6 +379,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0231-power-of-two) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Harshigupta28/leetcode-solutions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Harshigupta28/leetcode-solutions/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Harshigupta28/leetcode-solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -615,6 +617,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0509-fibonacci-number) |
 ## Primality Test
 |  |
