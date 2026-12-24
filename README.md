@@ -292,6 +292,7 @@
 | [0202-happy-number](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0204-count-primes) |
 | [0263-ugly-number](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0263-ugly-number) |
+| [0319-bulb-switcher](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0367-valid-perfect-square) |
 | [0415-add-strings](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0415-add-strings) |
 | [0441-arranging-coins](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0441-arranging-coins) |
@@ -628,4 +629,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/Harshigupta28/leetcode-solutions/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
