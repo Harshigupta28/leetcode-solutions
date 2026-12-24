@@ -291,6 +291,7 @@
 | [0189-rotate-array](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0263-ugly-number) |
 | [0319-bulb-switcher](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0367-valid-perfect-square) |
@@ -384,6 +385,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0258-add-digits) |
 | [0415-add-strings](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0682-baseball-game) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
@@ -559,6 +561,7 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0204-count-primes) |
+| [0258-add-digits](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0258-add-digits) |
 | [1201-ugly-number-iii](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Harshigupta28/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Rolling Hash
