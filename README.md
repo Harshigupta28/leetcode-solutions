@@ -17,6 +17,7 @@
 | [0557-reverse-words-in-a-string-iii](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0678-valid-parenthesis-string](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0856-score-of-parentheses) |
+| [0859-buddy-strings](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0859-buddy-strings) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
@@ -197,6 +198,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0383-ransom-note](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0383-ransom-note) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0859-buddy-strings](https://github.com/Harshigupta28/leetcode-solutions/tree/master/0859-buddy-strings) |
 | [1202-smallest-string-with-swaps](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Harshigupta28/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Harshigupta28/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
